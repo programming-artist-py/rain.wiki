@@ -4,4 +4,4 @@ the rain project is comprised of two elements:
 
 [Rain](https://github.com/programming-artist-py/rain/wiki/Rain) - a simplistic programming language designed in python
 
-[Rainc](https://github.com/programming-artist-py/rain/wiki/RainC) - a multitool-style CLI-based assistant.
+[RainC](https://github.com/programming-artist-py/rain/wiki/RainC) - a multitool-style CLI-based assistant.
