@@ -51,3 +51,4 @@ to reference other rain files, you will first need to have both rain files in th
     ~filename
 
 this will import all of the objects and calls into the runtime and allow you to use them in the main file.
+(references are defined outside of objects, not inside them)
