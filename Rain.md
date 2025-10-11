@@ -45,7 +45,7 @@ mutable variables follow an index pattern meaning:
 In this instance, the first input given when calling the object is mapped to mutable variable one, (1), and the second input given is mapped to mutable variable two, (2), which can be used in the object by giving the index of the input inside of parenthesis.
 
 ## referencing other files
-(referencing packages are only in 0.2.0+)
+(referencing packages is only in 0.2.0+)
 to reference other rain files, you will first need to have both rain files in the same directory, once this is done you can reference the other file by using this syntax:
 
     ~filename
