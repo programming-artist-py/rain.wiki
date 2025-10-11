@@ -9,7 +9,7 @@ the rain project is comprised of two elements:
 
 0.1.0:
 
-Main release, adds the basic OOP-styled rain and the first two rainC tools: Rain Build and Rain Make. (+ Rain run but that is just rain)
+Main release, added the basic OOP-styled rain and the first two rainC tools: Rain Build and Rain Make. (+ Rain run but that is just rain)
 
 0.2.0:
 
