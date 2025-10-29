@@ -19,6 +19,11 @@ Added file referencing, Rain Packages and a new rainC tool: Rain Package Manager
 
 First part of the 3 series. Added inheritance between objects.
 
-0.3.5: (possible plan)
+0.3.5:
 
-Second part of the 3 series. Might add conditional objects, and conditional commands.
+Second part of the 3 series. Small update!
+when running a project that uses rpm packages, you will now need to specify an include file. If you don't know how to structure one then you can use your global include list:
+
+    rainc run main.rain -i rainc/incl/INCLUDE
+
+this can be slower since it loads every package you have installed while when using a local include file, it can be faster since it only loads the specified packages.
