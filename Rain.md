@@ -71,3 +71,31 @@ To make an object inherit another object's variables (even mutable ones!) you ca
     child:
 
 (Note: mutable variables only pass down to the child object after calling the parent object.)
+
+## Commands
+
+0.1.0:
+ADD {VAROUT} {VARINa} {VARINb}
+adds VARINa and VARINb and sets VAROUT to the solution
+
+SET {VAR} {VAL}
+sets variable VAR to VAL
+
+PRINT {IN1} {IN2} {IN3} {INetc}
+prints out every single argument given to it (has no argument limit)
+
+0.2.0-0.3.5:
+has the same commands as 0.1.0,
+
+0.4.0:
+has the same commands as the previous versions but also:
+
+* condition commands are commands that can return an expression, this means any object that uses ?? on the object that has a condition command will be a conditional
+
+RET {expression}
+this is a condition command*
+every argument given to RET is seen as one expression so 4<x<10 is the exact same as 4 < x < 10, if the expression given is true, it'll return a true expression, if the expression given is false, it'll return a false expression.
+
+EXST {VAR}
+this is a condition command*
+it takes in a variable VAR, if VAR exists then it'll return a true expression, if it doesn't exist then it'll return a false expression
