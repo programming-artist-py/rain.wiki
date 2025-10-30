@@ -72,6 +72,25 @@ To make an object inherit another object's variables (even mutable ones!) you ca
 
 (Note: mutable variables only pass down to the child object after calling the parent object.)
 
+## Condition and Conditionals
+(only in 0.4.0+)
+
+Condition is any object that has a condition command in it (e.g: RET, EXST, etc), Condition can be used to define Conditionals.
+
+A conditional is any object that only runs when its corresponding condition has a condition command that gives a true expression.
+
+A true expression is just when the arguments of the condition command are true.
+
+To define a conditional object you could use this syntax:
+
+    :condition {
+        RET true
+    }
+
+    :conditional ?? condition {
+        PRINT "condition is true"
+    }
+
 ## Commands
 
 ### 0.1.0:
