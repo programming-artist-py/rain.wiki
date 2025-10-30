@@ -28,4 +28,5 @@ if you are running 0.3.5+, you can also just use your global INCLUDE file, this 
 
     -i rainc/incl/INCLUDE
 
-this can potentially be slower to run/build since it will load every installed package, as apposed to only loading specified packages when using a local INCLUDE file.
+this can potentially be slower to run since it will load every installed package, as apposed to only loading specified packages when using a local INCLUDE file.
+(you can't use the global include file when building)
