@@ -16,7 +16,7 @@ Once this INCLUDE file is made, you can include your package in your rain files 
 
     ~incl/lorimepsum
 
-# And how do I include my INCLUDE file when building (and running 0.3.5+)
+# how do I include my INCLUDE file when building (and running 0.3.5+)
 
 to include it when building, just add -i INCLPATH to your build command, replace INCLPATH with the relative path to your INCLUDE file.
 
