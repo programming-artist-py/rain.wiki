@@ -27,3 +27,5 @@ to include it when running, just add -i INCLPATH to your run command like when b
 if you are running 0.3.5+, you can also just use your global INCLUDE file, this can be done by doing exactly:
 
     -i rainc/incl/INCLUDE
+
+this can potentially be slower to run/build since it will load every installed package, as apposed to only loading specified packages when using a local INCLUDE file.
