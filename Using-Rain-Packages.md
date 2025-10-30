@@ -22,3 +22,8 @@ to include it when building, just add -i INCLPATH to your build command, replace
 
 (only in 0.3.5+)
 to include it when running, just add -i INCLPATH to your run command like when building.
+
+
+if you are running 0.3.5+, you can also just use your global INCLUDE file, this can be done by doing exactly:
+
+    -i rainc/incl/INCLUDE
