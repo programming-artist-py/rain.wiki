@@ -46,6 +46,7 @@ In this instance, the first input given when calling the object is mapped to mut
 
 ## referencing other files
 (referencing packages is only in 0.2.0+, see [Using Rain Packages](https://github.com/programming-artist-py/rain/wiki/Using-Rain-Packages))
+
 to reference other rain files, you will first need to have both rain files in the same directory, once this is done you can reference the other file by using this syntax:
 
     ~filename
@@ -55,6 +56,7 @@ this will import all of the objects and calls into the runtime and allow you to 
 
 ## Inheratance
 (only in 0.3.0+)
+
 To make an object inherit another object's variables (even mutable ones!) you can make a child object using this syntax:
 
     # parent object
@@ -125,4 +127,4 @@ every argument given to RET is seen as one expression so 4<x<10 is the exact sam
     EXST {VAR}
 
 this is a condition command*
-it takes in a variable VAR, if VAR exists then it'll return a true expression, if it doesn't exist then it'll return a false expression
+it takes in a variable VAR, if VAR exists then it'll return a true expression, if it doesn't exist then it'll return a false expression.
