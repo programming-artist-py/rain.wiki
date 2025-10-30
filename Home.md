@@ -27,3 +27,16 @@ when running a project that uses rpm packages, you will now need to specify an i
     rainc run main.rain -i rainc/incl/INCLUDE
 
 this can be slower since it loads every package you have installed while when using a local include file, it can be faster since it only loads the specified packages.
+
+0.4.0:
+
+Added conditional objects and condition commands,
+conditional objects are objects defined with a condition object with this syntax :conditional ?? condition.
+
+conditional objects will only run when called AND if their corresponding condition object returns a true expression.
+
+if a condition object doesn't have any condition commands (e.g: RET, EXST, etc) it will raise an error for an invalid condition object.
+
+then for a condition object to return either a false or true expression it'll need to have RET or EXST return true or false.
+
+For a more indepth version, read [Condition and Conditionals](https://github.com/programming-artist-py/rain/wiki/Rain#condition-and-conditionals)
