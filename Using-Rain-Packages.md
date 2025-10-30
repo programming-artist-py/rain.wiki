@@ -15,3 +15,10 @@ The syntax of this INCLUDE file is:
 Once this INCLUDE file is made, you can include your package in your rain files like this:
 
     ~incl/lorimepsum
+
+# And how do I include my INCLUDE file when building (and running 0.3.5+)
+
+to include it when building, just add -i INCLPATH to your build command, replace INCLPATH with the relative path to your INCLUDE file.
+
+(only in 0.3.5+)
+to include it when running, just add -i INCLPATH to your run command like when building.
