@@ -40,3 +40,33 @@ if a condition object doesn't have any condition commands (e.g: RET, EXST, etc) 
 then for a condition object to return either a false or true expression it'll need to have RET or EXST return true or false.
 
 For a more indepth version, read [Condition and Conditionals](https://github.com/programming-artist-py/rain/wiki/Rain#condition-and-conditionals)
+
+0.4.5:
+
+Added inline/single-line objects, these objects behave like normal ones but use this syntax:
+:object {SET a "Hello, world!"; PRINT a}
+
+Added ability for an object to inherit multiple objects:
+:first {SET a 4}
+:second {SET b 3}
+:third >> first && second {ADD c a b; PRINT c}
+third:
+
+Added the rest of the maths commands:
+SUB VAROUT VARINa VARINb *SUBtraction
+MUL VAROUT VARINa VARINb *MULtiplication
+DIV VAROUT VARINa VARINb *DIVision
+MOD VAROUT VARINa VARINb *MODulo
+
+Added call command:
+CALL OBJNAME ARGS...
+the first argument is the object name of which you want to call, the rest of the args act as mutable variables to that called object.
+
+Added Rain.bat and Rain.cnf:
+
+Rain.cnf is a config file that has two required values and variables, the required values are variables that need to be defined:
+run_options and build_options, it's pretty much just rainc build/run + those options, any other value defined are variables that can be used inside of run_options and build_options.
+
+Rain.bat is just a windows batch file that parse rain.cnf so that when you do ./rain.bat build, it uses your build_options (same for ./rain.bat run). I can't be bothered to make a Linux equivalent because first of all, I can't test whether the linux equivalent even works and second of all, you linux users are used to running long commands into your terminal.
+
+Added local packages to RRT where now your INCL file can specify a relative path and it'll actually work for RRT instead of just RBT.
