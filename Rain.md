@@ -74,6 +74,11 @@ To make an object inherit another object's variables (even mutable ones!) you ca
 
 (Note: mutable variables only pass down to the child object after calling the parent object.)
 
+prior to 0.4.5, you can only inherit one object, 0.4.5+ you can inherit multiple objects using this syntax:
+:parent1 {SET a 4}
+:parent2 {SET b 2}
+:child >> parent1 && parent2 {MUL c a b; PRINT c}
+
 ## Condition and Conditionals
 (only in 0.4.0+)
 
