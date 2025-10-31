@@ -134,3 +134,25 @@ every argument given to RET is seen as one expression so 4<x<10 is the exact sam
 
 this is a condition command*
 it takes in a variable VAR, if VAR exists then it'll return a true expression, if it doesn't exist then it'll return a false expression.
+
+### 0.4.5:
+
+    CALL {OBJ} {args...}
+
+this command calls the object OBJ, further arguments are used as mutable variables to the called object.
+
+    SUB {VAROUT} {VARINa} {VARINb}
+
+subtracts VARINa from VARINb and sets VAROUT to the solution
+
+    MUL {VAROUT} {VARINa} {VARINb}
+
+multiplies VARINa with VARINb and sets VAROUT to the solution
+
+    DIV {VAROUT} {VARINa} {VARINb}
+
+divides VARINa by VARINb and sets VAROUT to the solution
+
+    MOD {VAROUT} {VARINa} {VARINb}
+
+gets the remainder from VARINa divided by VARINb and sets VAROUT to the solution
