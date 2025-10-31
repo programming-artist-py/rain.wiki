@@ -70,3 +70,5 @@ run_options and build_options, it's pretty much just rainc build/run + those opt
 Rain.bat is just a windows batch file that parse rain.cnf so that when you do ./rain.bat build, it uses your build_options (same for ./rain.bat run). I can't be bothered to make a Linux equivalent because first of all, I can't test whether the linux equivalent even works and second of all, you linux users are used to running long commands into your terminal.
 
 Added local packages to RRT where now your INCL file can specify a relative path and it'll actually work for RRT instead of just RBT.
+
+Updated RPM list to have the full path to the packages listed.
