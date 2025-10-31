@@ -6,7 +6,6 @@ RainC is a CLI tool designed as an assistant to Rain, it is made up of:
 #### Rain Make Tool, RMT.
 #### Rain Package Manager, RPM. *as of 0.2.0
 
-
 # What is RBT / Rain Build Tool
 
 RBT is a RainC tool that allows you to build your rain project into a single executable.
@@ -44,6 +43,8 @@ options:
 # What is RMT / Rain Make Tool
 
 Rain Make Tool sets up a simple rain project using a template
+
+as of 0.4.5, RMT will contain a rain.bat and rain.cnf, take a look at the changelogs in [rain project wiki homepage](https://github.com/programming-artist-py/rain/wiki) for a basic understanding of them.
 
 ## Syntax
 
